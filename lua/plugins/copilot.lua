@@ -1,0 +1,125 @@
+return {}
+-- return {
+-- 	-- Import copilot extra (you can also use `:LazyExtras` to install it)
+-- 	{ import = "lazyvim.plugins.extras.ai.copilot" },
+--
+-- 	-- Source replacement
+-- 	{
+-- 		"giuxtaposition/blink-cmp-copilot",
+-- 		enabled = false,
+-- 	},
+-- 	{
+-- 		{
+-- 			"zbirenbaum/copilot.lua",
+-- 			event = "InsertEnter",
+-- 			cmd = "Copilot",
+-- 			config = function()
+-- 				require("copilot").setup({
+-- 					panel = {
+-- 						enabled = true,
+-- 						auto_refresh = true,
+-- 						keymap = {
+-- 							jump_prev = "[[",
+-- 							jump_next = "]]",
+-- 							accept = "<CR>",
+-- 							refresh = "gr",
+-- 							open = "<M-CR>",
+-- 						},
+-- 						layout = {
+-- 							position = "bottom",
+-- 							ratio = 0.4,
+-- 						},
+-- 					},
+-- 					suggestion = {
+-- 						enabled = false, -- Usar com blink.cmp
+-- 						auto_trigger = false,
+-- 					},
+-- 					filetypes = {
+-- 						yaml = true,
+-- 						markdown = true,
+-- 						help = false,
+-- 						gitcommit = true,
+-- 						gitrebase = false,
+-- 						["."] = false,
+-- 						-- Linguagens principais
+-- 						lua = true,
+-- 						python = true,
+-- 						javascript = true,
+-- 						typescript = true,
+-- 						go = true,
+-- 						rust = true,
+-- 						java = true,
+-- 						c = true,
+-- 						cpp = true,
+-- 						elixir = true,
+-- 					},
+-- 					copilot_node_command = "node",
+-- 					server_opts_overrides = {
+-- 						trace = "verbose",
+-- 						settings = {
+-- 							advanced = {
+-- 								listCount = 10,
+-- 								inlineSuggestCount = 5,
+-- 								-- Configurações para melhor contexto
+-- 								contextWindow = 8192, -- Aumenta janela de contexto
+-- 								codeContext = true,
+-- 								fileContext = true,
+-- 								repositoryContext = true,
+-- 							},
+-- 							-- Configurações específicas para usar arquivos locais
+-- 							workspace = {
+-- 								includePatterns = {
+-- 									"**/*.lua",
+-- 									"**/*.py",
+-- 									"**/*.js",
+-- 									"**/*.ts",
+-- 									"**/*.jsx",
+-- 									"**/*.tsx",
+-- 									"**/*.go",
+-- 									"**/*.rs",
+-- 									"**/*.java",
+-- 									"**/*.ex",
+-- 									"**/*.exs",
+-- 									"**/*.md",
+-- 									"**/*.json",
+-- 									"**/*.yaml",
+-- 									"**/*.yml",
+-- 									"**/*.toml",
+-- 								},
+-- 								excludePatterns = {
+-- 									"**/node_modules/**",
+-- 									"**/target/**",
+-- 									"**/.git/**",
+-- 									"**/build/**",
+-- 									"**/dist/**",
+-- 									"**/__pycache__/**",
+-- 									"**/vendor/**",
+-- 									"**/.venv/**",
+-- 									"**/venv/**",
+-- 								},
+-- 							},
+-- 						},
+-- 					},
+-- 				})
+-- 			end,
+-- 		},
+-- 	},
+-- 	{
+-- 		"saghen/blink.cmp",
+-- 		dependencies = {
+-- 			"fang2hou/blink-copilot",
+-- 			opts = {
+-- 				debounce = 100,
+-- 			},
+-- 		},
+-- 		opts = {
+-- 			sources = {
+-- 				providers = {
+-- 					copilot = {
+-- 						module = "blink-copilot",
+-- 					},
+-- 				},
+-- 			},
+-- 		},
+-- 	},
+-- }
