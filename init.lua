@@ -10,7 +10,7 @@ require("conform").setup({
 	},
 })
 
-vim.cmd.colorscheme("oldworld")
+-- vim.cmd.colorscheme("oldworld")
 
 vim.diagnostic.config({
 	virtual_text = false,
